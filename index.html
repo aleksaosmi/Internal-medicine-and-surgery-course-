@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Mastery | Elite Training for Future Clinicians</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c0a18;
+            color: #e5e7eb;
+            background-image:
+                radial-gradient(at 27% 37%, hsla(215, 98%, 61%, 0.1) 0px, transparent 50%),
+                radial-gradient(at 97% 21%, hsla(284, 76%, 46%, 0.1) 0px, transparent 50%),
+                radial-gradient(at 70% 94%, hsla(284, 76%, 46%, 0.1) 0px, transparent 50%),
+                radial-gradient(at 10% 29%, hsla(215, 98%, 61%, 0.1) 0px, transparent 50%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient-text {
+            background: linear-gradient(135deg, #a855f7 0%, #60a5fa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .cta-gradient {
+            background: linear-gradient(135deg, #6d28d9 0%, #2563eb 100%);
+        }
+        .section-fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .section-fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header Section -->
+    <header id="header" class="glass-card sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-white">Medical Mastery</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#program" class="text-gray-300 hover:text-white transition-colors duration-300">The Program</a>
+                <a href="#advantages" class="text-gray-300 hover:text-white transition-colors duration-300">Your Edge</a>
+                <a href="#testimonials" class="text-gray-300 hover:text-white transition-colors duration-300">Success Stories</a>
+            </nav>
+            <a href="#signup" class="cta-gradient text-white font-semibold py-2 px-5 rounded-full hover:opacity-90 transition-all duration-300 shadow-lg hover:shadow-purple-500/50 transform hover:-translate-y-0.5">
+                Enroll Now
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="pt-24 pb-28 md:pt-32 md:pb-36">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">
+                    Go Beyond the Textbook.
+                    <span class="hero-gradient-text block mt-2">Master Clinical Medicine.</span>
+                </h1>
+                <p class="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-gray-300">
+                    Are you a medical student or junior doctor aiming for excellence? This program is your launchpad. We translate complex theory from Internal Medicine and Surgery into practical, career-defining skills using evidence-based, real-world clinical scenarios.
+                </p>
+                <div class="mt-10">
+                    <a href="#program" class="cta-gradient text-white font-bold py-4 px-8 rounded-full text-lg hover:opacity-90 transition-all duration-300 shadow-2xl hover:shadow-blue-400/50 transform hover:-translate-y-1">
+                        Discover Your Potential
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Details Section -->
+        <section id="program" class="py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 section-fade-in">
+                    <h2 class="text-4xl font-extrabold text-white">What You Will Master</h2>
+                    <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-400">
+                        This isn't just another lecture series. It's an interactive mentorship designed to sharpen your clinical intuition and decision-making.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+                    <!-- Card 1 -->
+                    <div class="glass-card p-8 rounded-2xl hover:border-purple-400/50 transition-all duration-300 transform hover:-translate-y-2 section-fade-in">
+                        <h3 class="text-2xl font-bold text-purple-400 mb-4">Advanced Case Deconstruction</h3>
+                        <p class="text-gray-300 text-base">
+                            We dissect complex cases from premier journals like <strong>The Lancet</strong> & <strong>NEJM</strong>. Learn to identify the subtle clues in a rare <strong>Guillain-Barré Syndrome</strong> presentation or the atypical signs of an aortic dissection.
+                        </p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="glass-card p-8 rounded-2xl hover:border-purple-400/50 transition-all duration-300 transform hover:-translate-y-2 section-fade-in" style="transition-delay: 100ms;">
+                        <h3 class="text-2xl font-bold text-purple-400 mb-4">Surgical Strategy & Tactics</h3>
+                        <p class="text-gray-300 text-base">
+                            Go inside the operating room, virtually. We break down the critical thinking behind a complex <strong>aortic aneurysm repair</strong>, from preoperative planning to intraoperative decision-making and postoperative care.
+                        </p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="glass-card p-8 rounded-2xl hover:border-purple-400/50 transition-all duration-300 transform hover:-translate-y-2 section-fade-in" style="transition-delay: 200ms;">
+                        <h3 class="text-2xl font-bold text-purple-400 mb-4">Diagnostic Reasoning Mastery</h3>
+                        <p class="text-gray-300 text-base">
+                            Elevate your ability to interpret labs, imaging, and physical exams. We focus on high-yield <strong>pattern recognition</strong> and building a robust <strong>differential diagnosis</strong> for any clinical problem.
+                        </p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="glass-card p-8 rounded-2xl hover:border-purple-400/50 transition-all duration-300 transform hover:-translate-y-2 section-fade-in" style="transition-delay: 300ms;">
+                        <h3 class="text-2xl font-bold text-purple-400 mb-4">Cutting-Edge Guidelines</h3>
+                        <p class="text-gray-300 text-base">
+                            Stay ahead of the curve. Every session integrates the latest guidelines from the <strong>American College of Physicians (ACP)</strong> and <strong>American College of Surgeons (ACS)</strong>, ensuring your knowledge is current and competitive.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advantages Section -->
+        <section id="advantages" class="py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 section-fade-in">
+                    <h2 class="text-4xl font-extrabold text-white">Gain Your Unfair Advantage</h2>
+                     <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-400">
+                        This program is engineered for one purpose: to accelerate your clinical career. Here’s how you'll stand out.
+                    </p>
+                </div>
+                <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                    <div class="flex items-start space-x-4 section-fade-in">
+                        <div class="flex-shrink-0 text-3xl text-purple-400 mt-1">✨</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Personalized Mentorship</h3>
+                            <p class="mt-1 text-gray-400">Your learning path is tailored to your specific level, specialty interests, and long-term career ambitions.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4 section-fade-in" style="transition-delay: 100ms;">
+                        <div class="flex-shrink-0 text-3xl text-purple-400 mt-1">🌍</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Global Flexibility</h3>
+                            <p class="mt-1 text-gray-400">Learn on your schedule, from anywhere in the world. Fit elite training into your busy life without compromise.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4 section-fade-in" style="transition-delay: 200ms;">
+                        <div class="flex-shrink-0 text-3xl text-purple-400 mt-1">📚</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Evidence-Based Curriculum</h3>
+                            <p class="mt-1 text-gray-400">Every lesson is built on a foundation of the latest medical literature and clinical best practices.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4 section-fade-in" style="transition-delay: 300ms;">
+                        <div class="flex-shrink-0 text-3xl text-purple-400 mt-1">🎯</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Career-Focused Outcomes</h3>
+                            <p class="mt-1 text-gray-400">Directly enhance your diagnostic precision, procedural confidence, and patient management skills.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-24">
+            <div class="container mx-auto px-6 section-fade-in">
+                 <div class="max-w-3xl mx-auto text-center glass-card p-10 rounded-2xl">
+                    <p class="text-2xl font-semibold text-white italic">
+                        “This program was the bridge I needed between theory and the reality of the hospital floor. My ability to diagnose based on physical examination has skyrocketed. It's an absolute game-changer.”
+                    </p>
+                    <p class="mt-6 font-bold text-purple-400">— Final-Year Medical Student, UK</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section id="signup" class="cta-gradient py-24">
+            <div class="container mx-auto px-6 text-center text-white section-fade-in">
+                <h2 class="text-4xl font-extrabold">Ready to Become a Top-Tier Clinician?</h2>
+                <p class="mt-4 max-w-2xl mx-auto text-lg text-blue-200">
+                    Spots are intentionally limited to ensure personalized attention. Apply now to secure your place and receive a <strong>complimentary one-on-one clinical case analysis session.</strong>
+                </p>
+                <div class="mt-10">
+                    <a href="mailto:aleksaosmi@gmail.com?subject=Application for the Medical Mastery Program" class="bg-white text-blue-600 font-bold py-4 px-8 rounded-full text-lg hover:bg-gray-100 transition-all duration-300 shadow-2xl hover:shadow-white/30 transform hover:-translate-y-1">
+                        Start Your Transformation Today
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="py-12">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+            <p>&copy; 2025 Medical Mastery. All Rights Reserved.</p>
+            <p class="mt-2 text-sm">Contact & Inquiries: <a href="mailto:aleksaosmi@gmail.com" class="hover:text-purple-400 transition-colors">aleksaosmi@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for animations -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.section-fade-in');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
